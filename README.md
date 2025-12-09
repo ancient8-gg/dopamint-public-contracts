@@ -1,7 +1,7 @@
 # Dopamint Protocol
 
 [![CI/CD Pipeline](https://github.com/ancient8-gg/dopamint-public-contracts/actions/workflows/ci.yaml/badge.svg)](https://github.com/ancient8-gg/dopamint-public-contracts/actions/workflows/ci.yaml)
-[![codecov](https://codecov.io/gh/ancient8-gg/dopamint-public-contracts/graph/badge.svg?token=oJariuVRuV)](https://codecov.io/gh/ancient8-gg/dopamint-public-contracts)
+[![codecov](https://codecov.io/gh/ancient8-gg/dopamint-public-contracts/branch/main/graph/badge.svg?token=oJariuVRuV)](https://codecov.io/gh/ancient8-gg/dopamint-public-contracts)
 
 ## Table of Contents
 
